@@ -17,7 +17,17 @@
       "line": "Goal 6 · Clean Water",
       "page": "/scenes/water/carlsbad-desalination-plant/",
       "icon": "data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 240 240%22 width=%22240%22 height=%22240%22 color=%22%23fff%22 fill=%22currentColor%22%3E %3Cdefs%3E %3Cmask id=%22water-cut%22%3E%3Crect width=%22240%22 height=%22240%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22104%22 cy=%22152%22 r=%228%22 fill=%22%23000%22/%3E%3Ccircle cx=%22134%22 cy=%22174%22 r=%226%22 fill=%22%23000%22/%3E%3Ccircle cx=%22130%22 cy=%22134%22 r=%224%22 fill=%22%23000%22/%3E%3C/mask%3E %3C/defs%3E %3Cpath d=%22M60 36 L78 208 H162 L180 36%22 fill=%22none%22 stroke=%22currentColor%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22 stroke-width=%2212%22/%3E %3Cpath d=%22M78 104 Q99 94 120 104 T162 104 L153 198 H87 Z%22 mask=%22url(%23water-cut)%22/%3E %3C/svg%3E",
-      "color": "#2f6f9f"
+      "color": "#2f6f9f",
+      "creator": "modelearth"
+    },
+    {
+      "story": "solar-energy-delivery-bots",
+      "title": "Solar Energy Delivery Bots",
+      "label": "Solar Energy Delivery Bots",
+      "line": "Goal 7 · Clean Energy",
+      "page": "/project/goals/world/energy/",
+      "icon": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 240' fill='none' stroke='%23fff' stroke-width='16' stroke-linejoin='round' stroke-linecap='round'%3E%3Crect x='28' y='48' width='184' height='144' rx='18'/%3E%3Cpath d='M44 176l52-60 36 40 24-26 40 46'/%3E%3Ccircle cx='160' cy='92' r='16' fill='%23fff' stroke='none'/%3E%3C/svg%3E",
+      "color": "#101f24"
     }
   ]
 }
